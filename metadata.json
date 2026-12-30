@@ -1,0 +1,10 @@
+{
+  "name": "Remix Chess Chat",
+  "description": "Chat with your chess pieces about strategy(or just banter).",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
